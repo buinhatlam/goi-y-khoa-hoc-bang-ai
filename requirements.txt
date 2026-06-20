@@ -1,0 +1,5 @@
+flask
+werkzeug
+gunicorn
+python-dotenv
+openai

@@ -1,0 +1,2790 @@
+{
+  "users": [
+    {
+      "id": "u001",
+      "name": "Bùi Nhật Lâm",
+      "email": "student@demo.com",
+      "password": "scrypt:32768:8:1$4pFUceAum9FAE8Rn$cf8f4560c1a067698d09bcb11cc259e34dfc674bf86f41c31e594993aada5dc6da006de705eff6cbba9407badb960ab9d635d2bc39acc3224ebb4c57211254d4",
+      "role": "student",
+      "status": "active",
+      "major": "ai",
+      "level": "advanced",
+      "skills": [
+        "web",
+        "fullstack"
+      ],
+      "interests": [],
+      "goal": "",
+      "careerTarget": "Web Fullstack Developer",
+      "hoursPerWeek": 8,
+      "learningStyle": "project",
+      "onboardingCompleted": true,
+      "passwordNote": "Demo password: 123456",
+      "loginFailedCount": 0
+    },
+    {
+      "id": "u002",
+      "name": "Giảng viên Demo",
+      "email": "teacher@demo.com",
+      "password": "scrypt:32768:8:1$EVqISckDIQvSSpDx$a14f2c18b550ddcb8f911a39047c8e4d37d4a9453c5857e1ba149c76c5bc102822ed903887a91934ed03a597e2a68347824105aecacf4c8157ff1aed88ed4723",
+      "role": "teacher",
+      "status": "active",
+      "major": "web",
+      "level": "advanced",
+      "skills": [
+        "javascript",
+        "react",
+        "nodejs",
+        "database"
+      ],
+      "interests": [
+        "teaching",
+        "project"
+      ],
+      "goal": "Tạo khóa học chất lượng",
+      "careerTarget": "Instructor",
+      "hoursPerWeek": 10,
+      "learningStyle": "project",
+      "onboardingCompleted": true,
+      "passwordNote": "Demo password: 123456",
+      "loginFailedCount": 0
+    },
+    {
+      "id": "u003",
+      "name": "Admin Demo",
+      "email": "admin@demo.com",
+      "password": "scrypt:32768:8:1$TB5KTiy1cBHQ3Hm1$3b9ddadc2cbd7ae27ed24beea29307bcf5dbf518c59896fcb6f815d1b8124f26052728d26adbd26c90fadb2643bf6130a5dc8d9b725d6b35fc44dc4ceef52565",
+      "role": "admin",
+      "status": "active",
+      "major": "system",
+      "level": "advanced",
+      "skills": [
+        "management",
+        "analytics"
+      ],
+      "interests": [
+        "dashboard",
+        "report"
+      ],
+      "goal": "Quản trị nền tảng học tập",
+      "careerTarget": "System Administrator",
+      "hoursPerWeek": 10,
+      "learningStyle": "project",
+      "onboardingCompleted": true,
+      "passwordNote": "Demo password: 123456",
+      "loginFailedCount": 0
+    }
+  ],
+  "careerRoadmaps": {
+    "Web Fullstack Developer": [
+      "html",
+      "css",
+      "javascript",
+      "react",
+      "nodejs",
+      "express",
+      "mysql",
+      "api",
+      "authentication",
+      "git",
+      "deploy",
+      "project"
+    ],
+    "AI Engineer": [
+      "python",
+      "data",
+      "pandas",
+      "numpy",
+      "machine learning",
+      "deep learning",
+      "model",
+      "computer vision",
+      "deploy"
+    ],
+    "Data Analyst": [
+      "python",
+      "sql",
+      "pandas",
+      "visualization",
+      "statistics",
+      "dashboard",
+      "business analysis"
+    ],
+    "Mobile Developer": [
+      "dart",
+      "flutter",
+      "mobile",
+      "api",
+      "state management",
+      "android",
+      "ios",
+      "deploy"
+    ],
+    "UI/UX Designer": [
+      "design thinking",
+      "ui",
+      "ux",
+      "figma",
+      "wireframe",
+      "prototype",
+      "user research"
+    ],
+    "Web Security Specialist": [
+      "web security",
+      "owasp",
+      "authentication",
+      "authorization",
+      "xss",
+      "sql injection",
+      "secure coding"
+    ]
+  },
+  "courses": [
+    {
+      "id": "c001",
+      "title": "HTML5 & CSS3 Foundation",
+      "category": "web",
+      "level": "beginner",
+      "teacherId": "u002",
+      "teacherName": "Giảng viên Demo",
+      "duration": 28,
+      "price": 0,
+      "rating": 4.8,
+      "students": 1260,
+      "status": "approved",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200",
+      "description": "Nắm vững HTML semantic, CSS layout, responsive design, flexbox, grid và xây dựng landing page thực tế.",
+      "outcomes": [
+        "Xây dựng giao diện responsive",
+        "Hiểu cấu trúc website",
+        "Làm landing page hoàn chỉnh"
+      ],
+      "tags": [
+        "html",
+        "css",
+        "frontend",
+        "responsive",
+        "website",
+        "landing page",
+        "ui"
+      ],
+      "modules": [
+        {
+          "title": "HTML semantic",
+          "lessons": [
+            "Cấu trúc HTML",
+            "Thẻ semantic",
+            "Form cơ bản"
+          ]
+        },
+        {
+          "title": "CSS layout",
+          "lessons": [
+            "Box model",
+            "Flexbox",
+            "CSS Grid"
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "HTML dùng để làm gì?",
+          "options": [
+            "Tạo cấu trúc trang web",
+            "Quản lý database",
+            "Huấn luyện AI",
+            "Chạy server"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviews": [
+        {
+          "userId": "u001",
+          "userName": "Bùi Nhật Lâm",
+          "rating": 5,
+          "comment": "Nội dung dễ hiểu, phù hợp để học nền tảng.",
+          "createdAt": "2026-06-01T08:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": "c002",
+      "title": "JavaScript Modern Web",
+      "category": "web",
+      "level": "intermediate",
+      "teacherId": "u002",
+      "teacherName": "Giảng viên Demo",
+      "duration": 42,
+      "price": 299000,
+      "rating": 4.9,
+      "students": 981,
+      "status": "approved",
+      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=1200",
+      "description": "Học JavaScript hiện đại, DOM, Fetch API, ES6+, bất đồng bộ và xây dựng ứng dụng web tương tác.",
+      "outcomes": [
+        "Thành thạo DOM",
+        "Gọi API",
+        "Xây dựng ứng dụng tương tác"
+      ],
+      "tags": [
+        "javascript",
+        "es6",
+        "frontend",
+        "dom",
+        "api",
+        "async",
+        "web"
+      ],
+      "modules": [
+        {
+          "title": "JavaScript căn bản",
+          "lessons": [
+            "Biến và kiểu dữ liệu",
+            "Hàm",
+            "Mảng và object"
+          ]
+        },
+        {
+          "title": "DOM và API",
+          "lessons": [
+            "DOM",
+            "Fetch API",
+            "Async/await"
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "fetch() dùng để?",
+          "options": [
+            "Gọi API",
+            "Tạo CSS",
+            "Thiết kế ảnh",
+            "Quản lý file"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "id": "c003",
+      "title": "ReactJS Project Masterclass",
+      "category": "web",
+      "level": "intermediate",
+      "teacherId": "u002",
+      "teacherName": "Giảng viên Demo",
+      "duration": 56,
+      "price": 599000,
+      "rating": 4.9,
+      "students": 760,
+      "status": "approved",
+      "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=1200",
+      "description": "Xây dựng SPA bằng ReactJS, component, props, state, hooks, router, quản lý form và kết nối API.",
+      "outcomes": [
+        "Tạo SPA",
+        "Dùng React Hooks",
+        "Kết nối REST API"
+      ],
+      "tags": [
+        "react",
+        "reactjs",
+        "javascript",
+        "frontend",
+        "spa",
+        "hooks",
+        "api",
+        "dashboard"
+      ],
+      "modules": [
+        {
+          "title": "React Foundation",
+          "lessons": [
+            "Component",
+            "Props",
+            "State"
+          ]
+        },
+        {
+          "title": "Hooks và Router",
+          "lessons": [
+            "useState",
+            "useEffect",
+            "React Router"
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "React component là gì?",
+          "options": [
+            "Khối giao diện tái sử dụng",
+            "Cơ sở dữ liệu",
+            "Server",
+            "Thuật toán mã hóa"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "id": "c004",
+      "title": "NodeJS Express REST API",
+      "category": "web",
+      "level": "advanced",
+      "teacherId": "u002",
+      "teacherName": "Giảng viên Demo",
+      "duration": 60,
+      "price": 699000,
+      "rating": 4.7,
+      "students": 620,
+      "status": "approved",
+      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200",
+      "description": "Thiết kế backend REST API với NodeJS, Express, xác thực, phân quyền, xử lý dữ liệu và bảo mật cơ bản.",
+      "outcomes": [
+        "Xây dựng API",
+        "Xác thực người dùng",
+        "Thiết kế backend"
+      ],
+      "tags": [
+        "nodejs",
+        "express",
+        "backend",
+        "api",
+        "authentication",
+        "database",
+        "fullstack"
+      ],
+      "modules": [
+        {
+          "title": "NodeJS Backend",
+          "lessons": [
+            "HTTP server",
+            "Express route",
+            "Middleware"
+          ]
+        },
+        {
+          "title": "REST API",
+          "lessons": [
+            "CRUD API",
+            "Validation",
+            "Auth"
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "ExpressJS dùng để?",
+          "options": [
+            "Xây dựng backend API",
+            "Thiết kế UI",
+            "Vẽ biểu đồ",
+            "Viết HTML"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "id": "c005",
+      "title": "MySQL Database for Developers",
+      "category": "web",
+      "level": "intermediate",
+      "teacherId": "u002",
+      "teacherName": "Giảng viên Demo",
+      "duration": 35,
+      "price": 399000,
+      "rating": 4.6,
+      "students": 540,
+      "status": "approved",
+      "image": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=1200",
+      "description": "Thiết kế cơ sở dữ liệu quan hệ, SQL, chuẩn hóa, khóa chính, khóa ngoại và truy vấn dữ liệu cho website.",
+      "outcomes": [
+        "Thiết kế database",
+        "Viết SQL",
+        "Tối ưu truy vấn cơ bản"
+      ],
+      "tags": [
+        "mysql",
+        "sql",
+        "database",
+        "backend",
+        "web",
+        "data modeling"
+      ],
+      "modules": [
+        {
+          "title": "SQL căn bản",
+          "lessons": [
+            "SELECT",
+            "INSERT/UPDATE",
+            "JOIN"
+          ]
+        },
+        {
+          "title": "Database design",
+          "lessons": [
+            "Table",
+            "Primary key",
+            "Foreign key"
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "SQL dùng để?",
+          "options": [
+            "Truy vấn dữ liệu",
+            "Tạo CSS",
+            "Vẽ logo",
+            "Gọi chatbot"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "id": "c006",
+      "title": "Python Data Analysis",
+      "category": "data",
+      "level": "beginner",
+      "teacherId": "u002",
+      "teacherName": "Giảng viên Demo",
+      "duration": 45,
+      "price": 399000,
+      "rating": 4.8,
+      "students": 870,
+      "status": "approved",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200",
+      "description": "Phân tích dữ liệu với Python, Pandas, NumPy, Matplotlib và xử lý dữ liệu từ file CSV.",
+      "outcomes": [
+        "Dùng Pandas",
+        "Làm sạch dữ liệu",
+        "Vẽ biểu đồ phân tích"
+      ],
+      "tags": [
+        "python",
+        "data",
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "analysis",
+        "csv"
+      ],
+      "modules": [
+        {
+          "title": "Python for Data",
+          "lessons": [
+            "List/dict",
+            "CSV",
+            "Function"
+          ]
+        },
+        {
+          "title": "Pandas",
+          "lessons": [
+            "DataFrame",
+            "Clean data",
+            "Groupby"
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Pandas dùng để?",
+          "options": [
+            "Xử lý dữ liệu",
+            "Thiết kế UI",
+            "Tạo backend",
+            "Mã hóa mật khẩu"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "id": "c007",
+      "title": "Machine Learning Practical",
+      "category": "ai",
+      "level": "intermediate",
+      "teacherId": "u002",
+      "teacherName": "Giảng viên Demo",
+      "duration": 70,
+      "price": 899000,
+      "rating": 4.8,
+      "students": 650,
+      "status": "approved",
+      "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200",
+      "description": "Học supervised learning, regression, classification, model evaluation và xây dựng mô hình dự đoán.",
+      "outcomes": [
+        "Huấn luyện model",
+        "Đánh giá model",
+        "Làm dự án dự đoán"
+      ],
+      "tags": [
+        "machine learning",
+        "ai",
+        "python",
+        "classification",
+        "regression",
+        "model",
+        "prediction"
+      ],
+      "modules": [
+        {
+          "title": "ML Foundation",
+          "lessons": [
+            "Dataset",
+            "Feature",
+            "Train/test"
+          ]
+        },
+        {
+          "title": "Algorithms",
+          "lessons": [
+            "Regression",
+            "Classification",
+            "KNN"
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Supervised learning cần gì?",
+          "options": [
+            "Dữ liệu có nhãn",
+            "CSS",
+            "HTML",
+            "Logo"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviews": []
+    },
+    {
+      "id": "c008",
+      "title": "UI/UX Design with Figma",
+      "category": "design",
+      "level": "beginner",
+      "teacherId": "u002",
+      "teacherName": "Giảng viên Demo",
+      "duration": 32,
+      "price": 299000,
+      "rating": 4.7,
+      "students": 710,
+      "status": "approved",
+      "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=1200",
+      "description": "Tư duy thiết kế UI/UX, wireframe, prototype, design system và kiểm thử trải nghiệm người dùng.",
+      "outcomes": [
+        "Thiết kế wireframe",
+        "Dùng Figma",
+        "Tạo prototype"
+      ],
+      "tags": [
+        "ui",
+        "ux",
+        "figma",
+        "design",
+        "prototype",
+        "wireframe",
+        "user experience"
+      ],
+      "modules": [
+        {
+          "title": "UX Foundation",
+          "lessons": [
+            "User research",
+            "Persona",
+            "User flow"
+          ]
+        },
+        {
+          "title": "Figma Prototype",
+          "lessons": [
+            "Wireframe",
+            "Prototype",
+            "Design system"
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Figma dùng để?",
+          "options": [
+            "Thiết kế giao diện",
+            "Viết backend",
+            "Chạy AI",
+            "Tạo SQL"
+          ],
+          "answer": 0
+        }
+      ],
+      "reviews": []
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "e001",
+      "userId": "u001",
+      "courseId": "c001",
+      "progress": 70,
+      "status": "learning",
+      "completedLessons": [
+        "Cấu trúc HTML",
+        "Thẻ semantic",
+        "Form cơ bản"
+      ],
+      "quizScore": 0
+    },
+    {
+      "id": "e1781580030305",
+      "userId": "u001",
+      "courseId": "c002",
+      "progress": 0,
+      "status": "learning",
+      "completedLessons": [],
+      "quizScore": 0
+    }
+  ],
+  "events": [
+    {
+      "type": "init",
+      "userId": "u001",
+      "time": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "type": "login",
+      "userId": "u001",
+      "time": "2026-06-16T02:18:18.575750Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u001",
+      "time": "2026-06-16T02:18:18.597524Z"
+    },
+    {
+      "type": "ai_assistant",
+      "userId": "u001",
+      "time": "2026-06-16T02:18:18.610043Z"
+    },
+    {
+      "type": "real_ai_plan_saved",
+      "userId": "u001",
+      "time": "2026-06-16T02:18:18.641796Z"
+    },
+    {
+      "type": "login",
+      "userId": "u001",
+      "time": "2026-06-16T03:18:29.615393Z"
+    },
+    {
+      "type": "ai_assistant",
+      "userId": "u001",
+      "time": "2026-06-16T03:18:38.072499Z"
+    },
+    {
+      "type": "ai_assistant",
+      "userId": "u001",
+      "time": "2026-06-16T03:18:51.863508Z"
+    },
+    {
+      "type": "ai_assistant",
+      "userId": "u001",
+      "time": "2026-06-16T03:19:49.167449Z"
+    },
+    {
+      "type": "ai_assistant",
+      "userId": "u001",
+      "time": "2026-06-16T03:19:59.315307Z"
+    },
+    {
+      "type": "ai_assistant",
+      "userId": "u001",
+      "time": "2026-06-16T03:20:17.712768Z"
+    },
+    {
+      "type": "ai_enroll_first",
+      "userId": "u001",
+      "time": "2026-06-16T03:20:30.305203Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u001",
+      "time": "2026-06-16T03:28:30.727799Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u001",
+      "time": "2026-06-16T03:28:33.719546Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u001",
+      "time": "2026-06-16T03:28:36.462287Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u001",
+      "time": "2026-06-16T03:28:36.608052Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u001",
+      "time": "2026-06-16T03:28:36.760921Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u001",
+      "time": "2026-06-16T03:28:36.892884Z"
+    },
+    {
+      "type": "ai_entry_quiz_created",
+      "userId": "u001",
+      "time": "2026-06-16T03:28:40.358162Z"
+    },
+    {
+      "type": "login",
+      "userId": "u001",
+      "time": "2026-06-20T12:22:16.553623Z"
+    },
+    {
+      "type": "ai_assistant",
+      "userId": "u001",
+      "time": "2026-06-20T12:22:34.949476Z"
+    },
+    {
+      "type": "ai_assistant",
+      "userId": "u001",
+      "time": "2026-06-20T12:22:52.450019Z"
+    },
+    {
+      "type": "ai_assistant",
+      "userId": "u001",
+      "time": "2026-06-20T12:23:12.877168Z"
+    },
+    {
+      "type": "ai_onboarding_completed",
+      "userId": "u001",
+      "time": "2026-06-20T12:23:34.508478Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u001",
+      "time": "2026-06-20T12:23:41.484820Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u001",
+      "time": "2026-06-20T12:23:43.739968Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u001",
+      "time": "2026-06-20T12:23:45.539746Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u001",
+      "time": "2026-06-20T12:23:45.971690Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u001",
+      "time": "2026-06-20T12:23:46.091501Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u001",
+      "time": "2026-06-20T12:23:46.256733Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u001",
+      "time": "2026-06-20T12:23:46.384993Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u001",
+      "time": "2026-06-20T12:23:46.556172Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u001",
+      "time": "2026-06-20T12:23:48.769770Z"
+    },
+    {
+      "type": "ai_entry_quiz_created",
+      "userId": "u001",
+      "time": "2026-06-20T12:23:56.351854Z"
+    },
+    {
+      "type": "ai_entry_quiz_submitted",
+      "userId": "u001",
+      "time": "2026-06-20T12:24:08.685732Z"
+    },
+    {
+      "type": "real_ai_plan_saved",
+      "userId": "u001",
+      "time": "2026-06-20T12:24:34.167090Z"
+    },
+    {
+      "type": "real_ai_plan_saved",
+      "userId": "u001",
+      "time": "2026-06-20T12:24:38.495524Z"
+    },
+    {
+      "type": "login",
+      "userId": "u002",
+      "time": "2026-06-20T12:24:50.980725Z"
+    },
+    {
+      "type": "ai_assistant",
+      "userId": "u002",
+      "time": "2026-06-20T12:25:04.023566Z"
+    },
+    {
+      "type": "login",
+      "userId": "u003",
+      "time": "2026-06-20T12:25:30.939688Z"
+    },
+    {
+      "type": "ai_learning_analysis",
+      "userId": "u003",
+      "time": "2026-06-20T12:25:55.986247Z"
+    },
+    {
+      "type": "ai_entry_quiz_created",
+      "userId": "u003",
+      "time": "2026-06-20T12:25:59.802142Z"
+    },
+    {
+      "type": "real_ai_plan_saved",
+      "userId": "u003",
+      "time": "2026-06-20T12:26:13.111777Z"
+    }
+  ],
+  "aiConversations": [
+    {
+      "id": "ai1781576298610",
+      "userId": "u001",
+      "message": "Tôi muốn học fullstack thì nên học gì?",
+      "result": {
+        "intent": "recommend_course",
+        "topic": "fullstack"
+      },
+      "time": "2026-06-16T02:18:18.610027Z"
+    },
+    {
+      "id": "ai1781579918072",
+      "userId": "u001",
+      "message": "hello",
+      "result": {
+        "intent": "general_support",
+        "topic": "web"
+      },
+      "time": "2026-06-16T03:18:38.072499Z"
+    },
+    {
+      "id": "ai1781579931863",
+      "userId": "u001",
+      "message": "bạn khỏe không",
+      "result": {
+        "intent": "general_support",
+        "topic": "web"
+      },
+      "time": "2026-06-16T03:18:51.863508Z"
+    },
+    {
+      "id": "ai1781579989167",
+      "userId": "u001",
+      "message": "tư vấn cho mình di",
+      "result": {
+        "intent": "learning_advice",
+        "topic": "web"
+      },
+      "time": "2026-06-16T03:19:49.167449Z"
+    },
+    {
+      "id": "ai1781579999315",
+      "userId": "u001",
+      "message": "đúng v",
+      "result": {
+        "intent": "general_support",
+        "topic": "web"
+      },
+      "time": "2026-06-16T03:19:59.315307Z"
+    },
+    {
+      "id": "ai1781580017712",
+      "userId": "u001",
+      "message": "gợi ý khóa học cho tôi",
+      "result": {
+        "intent": "recommend_course",
+        "topic": "web"
+      },
+      "time": "2026-06-16T03:20:17.712768Z"
+    },
+    {
+      "id": "ai1781958154949",
+      "userId": "u001",
+      "message": "hello",
+      "result": {
+        "intent": "general_support",
+        "topic": "web"
+      },
+      "time": "2026-06-20T12:22:34.949476Z"
+    },
+    {
+      "id": "ai1781958172450",
+      "userId": "u001",
+      "message": "tôi muốn bạn giới thiệu khóa học",
+      "result": {
+        "intent": "explain_lesson",
+        "topic": "web"
+      },
+      "time": "2026-06-20T12:22:52.450019Z"
+    },
+    {
+      "id": "ai1781958192877",
+      "userId": "u001",
+      "message": "fullstack",
+      "result": {
+        "intent": "general_support",
+        "topic": "fullstack"
+      },
+      "time": "2026-06-20T12:23:12.877168Z"
+    },
+    {
+      "id": "ai1781958304023",
+      "userId": "u002",
+      "message": "Tạo syllabus cho khóa học của tôi",
+      "result": {
+        "intent": "teacher_support",
+        "topic": "web"
+      },
+      "time": "2026-06-20T12:25:04.023566Z"
+    }
+  ],
+  "aiPlans": [
+    {
+      "id": "plan1781958274345",
+      "userId": "u001",
+      "target": "Web Fullstack Developer",
+      "readiness": 17,
+      "levelText": "Cần học nền tảng trước",
+      "skillGap": [
+        {
+          "skill": "html",
+          "status": "missing"
+        },
+        {
+          "skill": "css",
+          "status": "missing"
+        },
+        {
+          "skill": "javascript",
+          "status": "missing"
+        },
+        {
+          "skill": "react",
+          "status": "missing"
+        },
+        {
+          "skill": "nodejs",
+          "status": "missing"
+        },
+        {
+          "skill": "express",
+          "status": "missing"
+        },
+        {
+          "skill": "mysql",
+          "status": "missing"
+        },
+        {
+          "skill": "api",
+          "status": "done"
+        },
+        {
+          "skill": "authentication",
+          "status": "missing"
+        },
+        {
+          "skill": "git",
+          "status": "missing"
+        },
+        {
+          "skill": "deploy",
+          "status": "missing"
+        },
+        {
+          "skill": "project",
+          "status": "done"
+        }
+      ],
+      "roadmap": [
+        {
+          "step": 1,
+          "courseId": "c004",
+          "title": "NodeJS Express REST API",
+          "level": "advanced",
+          "duration": 60,
+          "score": 55,
+          "reason": "Nội dung giống hồ sơ, Phù hợp trình độ, Trùng kỹ năng: api, backend, database, Bổ sung kỹ năng: nodejs, express, authentication, Đánh giá cao",
+          "outcome": "Xây dựng API"
+        },
+        {
+          "step": 2,
+          "courseId": "c001",
+          "title": "HTML5 & CSS3 Foundation",
+          "level": "beginner",
+          "duration": 28,
+          "score": 13,
+          "reason": "Nội dung giống hồ sơ, Trùng kỹ năng: frontend, website, Bổ sung kỹ năng: html, css, responsive, Đánh giá cao, Đã đăng ký",
+          "outcome": "Xây dựng giao diện responsive"
+        },
+        {
+          "step": 3,
+          "courseId": "c003",
+          "title": "ReactJS Project Masterclass",
+          "level": "intermediate",
+          "duration": 56,
+          "score": 40,
+          "reason": "Nội dung giống hồ sơ, Trùng kỹ năng: api, frontend, project, Bổ sung kỹ năng: react, reactjs, javascript, Đánh giá cao",
+          "outcome": "Tạo SPA"
+        },
+        {
+          "step": 4,
+          "courseId": "c005",
+          "title": "MySQL Database for Developers",
+          "level": "intermediate",
+          "duration": 35,
+          "score": 47,
+          "reason": "Nội dung giống hồ sơ, Trùng kỹ năng: api, backend, database, Bổ sung kỹ năng: mysql, sql, data modeling",
+          "outcome": "Thiết kế database"
+        },
+        {
+          "step": 5,
+          "courseId": "c002",
+          "title": "JavaScript Modern Web",
+          "level": "intermediate",
+          "duration": 42,
+          "score": 34,
+          "reason": "Nội dung giống hồ sơ, Trùng kỹ năng: api, backend, frontend, Bổ sung kỹ năng: javascript, es6, dom, Đánh giá cao, Đã đăng ký",
+          "outcome": "Thành thạo DOM"
+        },
+        {
+          "step": 6,
+          "courseId": "c006",
+          "title": "Python Data Analysis",
+          "level": "beginner",
+          "duration": 45,
+          "score": 22,
+          "reason": "Bổ sung kỹ năng: python, data, pandas, Đánh giá cao",
+          "outcome": "Dùng Pandas"
+        }
+      ],
+      "recommendedCourses": [
+        {
+          "id": "c007",
+          "title": "Machine Learning Practical",
+          "score": 57,
+          "level": "intermediate",
+          "duration": 70,
+          "explanation": "AI chấm 57/100 vì khóa học thuộc đúng lĩnh vực AI; giúp bổ sung kỹ năng còn thiếu: machine learning, ai, python, classification; khóa học có đánh giá cao."
+        },
+        {
+          "id": "c004",
+          "title": "NodeJS Express REST API",
+          "score": 55,
+          "level": "advanced",
+          "duration": 60,
+          "explanation": "AI chấm 55/100 vì cấp độ phù hợp với trình độ hiện tại; trùng với kỹ năng/sở thích: api, backend, database, frontend; giúp bổ sung kỹ năng còn thiếu: nodejs, express, authentication; khóa học có đánh giá cao."
+        },
+        {
+          "id": "c005",
+          "title": "MySQL Database for Developers",
+          "score": 47,
+          "level": "intermediate",
+          "duration": 35,
+          "explanation": "AI chấm 47/100 vì trùng với kỹ năng/sở thích: api, backend, database, frontend; giúp bổ sung kỹ năng còn thiếu: mysql, sql, data modeling; khóa học có đánh giá cao."
+        },
+        {
+          "id": "c003",
+          "title": "ReactJS Project Masterclass",
+          "score": 40,
+          "level": "intermediate",
+          "duration": 56,
+          "explanation": "AI chấm 40/100 vì trùng với kỹ năng/sở thích: api, frontend, project; giúp bổ sung kỹ năng còn thiếu: react, reactjs, javascript, spa; khóa học có đánh giá cao."
+        },
+        {
+          "id": "c002",
+          "title": "JavaScript Modern Web",
+          "score": 34,
+          "level": "intermediate",
+          "duration": 42,
+          "explanation": "AI chấm 34/100 vì trùng với kỹ năng/sở thích: api, backend, frontend, fullstack; giúp bổ sung kỹ năng còn thiếu: javascript, es6, dom, async; khóa học có đánh giá cao."
+        }
+      ],
+      "weeklyTasks": [
+        {
+          "week": 1,
+          "title": "Tuần 1: NodeJS Express REST API",
+          "tasks": [
+            "Học nội dung chính của khóa NodeJS Express REST API",
+            "Ghi chú kiến thức quan trọng",
+            "Làm quiz kiểm tra nhanh",
+            "Hỏi AI Mentor nếu chưa hiểu bài"
+          ],
+          "expectedOutcome": "Xây dựng API"
+        },
+        {
+          "week": 2,
+          "title": "Tuần 2: HTML5 & CSS3 Foundation",
+          "tasks": [
+            "Học nội dung chính của khóa HTML5 & CSS3 Foundation",
+            "Ghi chú kiến thức quan trọng",
+            "Làm quiz kiểm tra nhanh",
+            "Hỏi AI Mentor nếu chưa hiểu bài"
+          ],
+          "expectedOutcome": "Xây dựng giao diện responsive"
+        },
+        {
+          "week": 3,
+          "title": "Tuần 3: ReactJS Project Masterclass",
+          "tasks": [
+            "Học nội dung chính của khóa ReactJS Project Masterclass",
+            "Ghi chú kiến thức quan trọng",
+            "Làm quiz kiểm tra nhanh",
+            "Hỏi AI Mentor nếu chưa hiểu bài"
+          ],
+          "expectedOutcome": "Tạo SPA"
+        },
+        {
+          "week": 4,
+          "title": "Tuần 4: MySQL Database for Developers",
+          "tasks": [
+            "Học nội dung chính của khóa MySQL Database for Developers",
+            "Ghi chú kiến thức quan trọng",
+            "Làm quiz kiểm tra nhanh",
+            "Hỏi AI Mentor nếu chưa hiểu bài"
+          ],
+          "expectedOutcome": "Thiết kế database"
+        },
+        {
+          "week": 5,
+          "title": "Tuần 5: JavaScript Modern Web",
+          "tasks": [
+            "Học nội dung chính của khóa JavaScript Modern Web",
+            "Ghi chú kiến thức quan trọng",
+            "Làm quiz kiểm tra nhanh",
+            "Hỏi AI Mentor nếu chưa hiểu bài"
+          ],
+          "expectedOutcome": "Thành thạo DOM"
+        },
+        {
+          "week": 6,
+          "title": "Tuần 6: Python Data Analysis",
+          "tasks": [
+            "Học nội dung chính của khóa Python Data Analysis",
+            "Ghi chú kiến thức quan trọng",
+            "Làm quiz kiểm tra nhanh",
+            "Hỏi AI Mentor nếu chưa hiểu bài"
+          ],
+          "expectedOutcome": "Dùng Pandas"
+        },
+        {
+          "week": 7,
+          "title": "Tuần 7: NodeJS Express REST API",
+          "tasks": [
+            "Học nội dung chính của khóa NodeJS Express REST API",
+            "Ghi chú kiến thức quan trọng",
+            "Làm quiz kiểm tra nhanh",
+            "Hỏi AI Mentor nếu chưa hiểu bài"
+          ],
+          "expectedOutcome": "Xây dựng API"
+        },
+        {
+          "week": 8,
+          "title": "Tuần 8: HTML5 & CSS3 Foundation",
+          "tasks": [
+            "Học nội dung chính của khóa HTML5 & CSS3 Foundation",
+            "Ghi chú kiến thức quan trọng",
+            "Làm quiz kiểm tra nhanh",
+            "Hỏi AI Mentor nếu chưa hiểu bài"
+          ],
+          "expectedOutcome": "Xây dựng giao diện responsive"
+        }
+      ],
+      "createdAt": "2026-06-20T12:24:34.345140Z",
+      "provider": {
+        "enabled": true,
+        "provider": "Gemini",
+        "model": "gemini-2.5-flash",
+        "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai/"
+      },
+      "realAiNote": "AI thật không trả về JSON hợp lệ nên hệ thống dùng kế hoạch nội bộ."
+    },
+    {
+      "id": "plan1781958368663",
+      "userId": "u003",
+      "target": "System Administrator",
+      "readiness": 0,
+      "levelText": "Cần học nền tảng trước",
+      "skillGap": [
+        {
+          "skill": "html",
+          "status": "missing"
+        },
+        {
+          "skill": "css",
+          "status": "missing"
+        },
+        {
+          "skill": "javascript",
+          "status": "missing"
+        },
+        {
+          "skill": "react",
+          "status": "missing"
+        },
+        {
+          "skill": "nodejs",
+          "status": "missing"
+        },
+        {
+          "skill": "express",
+          "status": "missing"
+        },
+        {
+          "skill": "mysql",
+          "status": "missing"
+        },
+        {
+          "skill": "api",
+          "status": "missing"
+        },
+        {
+          "skill": "authentication",
+          "status": "missing"
+        },
+        {
+          "skill": "git",
+          "status": "missing"
+        },
+        {
+          "skill": "deploy",
+          "status": "missing"
+        },
+        {
+          "skill": "project",
+          "status": "missing"
+        }
+      ],
+      "roadmap": [
+        {
+          "step": 1,
+          "courseId": "c004",
+          "title": "NodeJS Express REST API",
+          "level": "advanced",
+          "duration": 60,
+          "score": 32,
+          "reason": "Phù hợp trình độ, Bổ sung kỹ năng: nodejs, express, backend, Đánh giá cao",
+          "outcome": "Xây dựng API"
+        },
+        {
+          "step": 2,
+          "courseId": "c003",
+          "title": "ReactJS Project Masterclass",
+          "level": "intermediate",
+          "duration": 56,
+          "score": 32,
+          "reason": "Trùng kỹ năng: dashboard, quan, Bổ sung kỹ năng: react, reactjs, javascript, Đánh giá cao",
+          "outcome": "Tạo SPA"
+        },
+        {
+          "step": 3,
+          "courseId": "c001",
+          "title": "HTML5 & CSS3 Foundation",
+          "level": "beginner",
+          "duration": 28,
+          "score": 20,
+          "reason": "Bổ sung kỹ năng: html, css, frontend, Đánh giá cao",
+          "outcome": "Xây dựng giao diện responsive"
+        },
+        {
+          "step": 4,
+          "courseId": "c002",
+          "title": "JavaScript Modern Web",
+          "level": "intermediate",
+          "duration": 42,
+          "score": 25,
+          "reason": "Bổ sung kỹ năng: javascript, es6, frontend, Đánh giá cao",
+          "outcome": "Thành thạo DOM"
+        },
+        {
+          "step": 5,
+          "courseId": "c005",
+          "title": "MySQL Database for Developers",
+          "level": "intermediate",
+          "duration": 35,
+          "score": 27,
+          "reason": "Trùng kỹ năng: quan, Bổ sung kỹ năng: mysql, sql, database",
+          "outcome": "Thiết kế database"
+        },
+        {
+          "step": 6,
+          "courseId": "c008",
+          "title": "UI/UX Design with Figma",
+          "level": "beginner",
+          "duration": 32,
+          "score": 21,
+          "reason": "Bổ sung kỹ năng: ui, ux, figma, Đánh giá cao",
+          "outcome": "Thiết kế wireframe"
+        }
+      ],
+      "recommendedCourses": [
+        {
+          "id": "c003",
+          "title": "ReactJS Project Masterclass",
+          "score": 32,
+          "level": "intermediate",
+          "duration": 56,
+          "explanation": "AI chấm 32/100 vì trùng với kỹ năng/sở thích: dashboard, quan; giúp bổ sung kỹ năng còn thiếu: react, reactjs, javascript, frontend; khóa học có đánh giá cao."
+        },
+        {
+          "id": "c004",
+          "title": "NodeJS Express REST API",
+          "score": 32,
+          "level": "advanced",
+          "duration": 60,
+          "explanation": "AI chấm 32/100 vì cấp độ phù hợp với trình độ hiện tại; giúp bổ sung kỹ năng còn thiếu: nodejs, express, backend, api; khóa học có đánh giá cao."
+        },
+        {
+          "id": "c005",
+          "title": "MySQL Database for Developers",
+          "score": 27,
+          "level": "intermediate",
+          "duration": 35,
+          "explanation": "AI chấm 27/100 vì trùng với kỹ năng/sở thích: quan; giúp bổ sung kỹ năng còn thiếu: mysql, sql, database, backend; khóa học có đánh giá cao."
+        },
+        {
+          "id": "c002",
+          "title": "JavaScript Modern Web",
+          "score": 25,
+          "level": "intermediate",
+          "duration": 42,
+          "explanation": "AI chấm 25/100 vì giúp bổ sung kỹ năng còn thiếu: javascript, es6, frontend, dom; khóa học có đánh giá cao."
+        },
+        {
+          "id": "c007",
+          "title": "Machine Learning Practical",
+          "score": 24,
+          "level": "intermediate",
+          "duration": 70,
+          "explanation": "AI chấm 24/100 vì giúp bổ sung kỹ năng còn thiếu: machine learning, ai, python, classification; khóa học có đánh giá cao."
+        }
+      ],
+      "weeklyTasks": [
+        {
+          "week": 1,
+          "title": "Tuần 1: NodeJS Express REST API",
+          "tasks": [
+            "Học nội dung chính của khóa NodeJS Express REST API",
+            "Ghi chú kiến thức quan trọng",
+            "Làm quiz kiểm tra nhanh",
+            "Hỏi AI Mentor nếu chưa hiểu bài"
+          ],
+          "expectedOutcome": "Xây dựng API"
+        },
+        {
+          "week": 2,
+          "title": "Tuần 2: ReactJS Project Masterclass",
+          "tasks": [
+            "Học nội dung chính của khóa ReactJS Project Masterclass",
+            "Ghi chú kiến thức quan trọng",
+            "Làm quiz kiểm tra nhanh",
+            "Hỏi AI Mentor nếu chưa hiểu bài"
+          ],
+          "expectedOutcome": "Tạo SPA"
+        },
+        {
+          "week": 3,
+          "title": "Tuần 3: HTML5 & CSS3 Foundation",
+          "tasks": [
+            "Học nội dung chính của khóa HTML5 & CSS3 Foundation",
+            "Ghi chú kiến thức quan trọng",
+            "Làm quiz kiểm tra nhanh",
+            "Hỏi AI Mentor nếu chưa hiểu bài"
+          ],
+          "expectedOutcome": "Xây dựng giao diện responsive"
+        },
+        {
+          "week": 4,
+          "title": "Tuần 4: JavaScript Modern Web",
+          "tasks": [
+            "Học nội dung chính của khóa JavaScript Modern Web",
+            "Ghi chú kiến thức quan trọng",
+            "Làm quiz kiểm tra nhanh",
+            "Hỏi AI Mentor nếu chưa hiểu bài"
+          ],
+          "expectedOutcome": "Thành thạo DOM"
+        },
+        {
+          "week": 5,
+          "title": "Tuần 5: MySQL Database for Developers",
+          "tasks": [
+            "Học nội dung chính của khóa MySQL Database for Developers",
+            "Ghi chú kiến thức quan trọng",
+            "Làm quiz kiểm tra nhanh",
+            "Hỏi AI Mentor nếu chưa hiểu bài"
+          ],
+          "expectedOutcome": "Thiết kế database"
+        },
+        {
+          "week": 6,
+          "title": "Tuần 6: UI/UX Design with Figma",
+          "tasks": [
+            "Học nội dung chính của khóa UI/UX Design with Figma",
+            "Ghi chú kiến thức quan trọng",
+            "Làm quiz kiểm tra nhanh",
+            "Hỏi AI Mentor nếu chưa hiểu bài"
+          ],
+          "expectedOutcome": "Thiết kế wireframe"
+        },
+        {
+          "week": 7,
+          "title": "Tuần 7: NodeJS Express REST API",
+          "tasks": [
+            "Học nội dung chính của khóa NodeJS Express REST API",
+            "Ghi chú kiến thức quan trọng",
+            "Làm quiz kiểm tra nhanh",
+            "Hỏi AI Mentor nếu chưa hiểu bài"
+          ],
+          "expectedOutcome": "Xây dựng API"
+        },
+        {
+          "week": 8,
+          "title": "Tuần 8: ReactJS Project Masterclass",
+          "tasks": [
+            "Học nội dung chính của khóa ReactJS Project Masterclass",
+            "Ghi chú kiến thức quan trọng",
+            "Làm quiz kiểm tra nhanh",
+            "Hỏi AI Mentor nếu chưa hiểu bài"
+          ],
+          "expectedOutcome": "Tạo SPA"
+        }
+      ],
+      "createdAt": "2026-06-20T12:26:08.663176Z",
+      "provider": {
+        "enabled": true,
+        "provider": "Gemini",
+        "model": "gemini-2.5-flash",
+        "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai/"
+      },
+      "realAiNote": "AI thật không trả về JSON hợp lệ nên hệ thống dùng kế hoạch nội bộ."
+    }
+  ],
+  "entryQuizzes": [
+    {
+      "id": "quiz1781580520358",
+      "userId": "u001",
+      "topic": "web fullstack",
+      "quiz": [
+        {
+          "q": "Bạn học web fullstack để làm gì?",
+          "options": [
+            "Đi làm/làm dự án thực tế",
+            "Chỉ xem qua",
+            "Không có mục tiêu",
+            "Không chắc"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Cách học web fullstack hiệu quả nhất là gì?",
+          "options": [
+            "Học lý thuyết kết hợp thực hành",
+            "Chỉ đọc tiêu đề",
+            "Bỏ qua bài tập",
+            "Không cần ôn tập"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Khi gặp lỗi trong quá trình học, bạn nên làm gì?",
+          "options": [
+            "Đọc lỗi, hỏi AI, thử sửa và ghi chú lại",
+            "Bỏ cuộc",
+            "Xóa dự án",
+            "Không cần tìm nguyên nhân"
+          ],
+          "answer": 0
+        }
+      ],
+      "createdAt": "2026-06-16T03:28:40.358162Z",
+      "status": "created"
+    },
+    {
+      "id": "quiz1781958236351",
+      "userId": "u001",
+      "topic": "web fullstack",
+      "quiz": [
+        {
+          "q": "Bạn học web fullstack để làm gì?",
+          "options": [
+            "Đi làm/làm dự án thực tế",
+            "Chỉ xem qua",
+            "Không có mục tiêu",
+            "Không chắc"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Cách học web fullstack hiệu quả nhất là gì?",
+          "options": [
+            "Học lý thuyết kết hợp thực hành",
+            "Chỉ đọc tiêu đề",
+            "Bỏ qua bài tập",
+            "Không cần ôn tập"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Khi gặp lỗi trong quá trình học, bạn nên làm gì?",
+          "options": [
+            "Đọc lỗi, hỏi AI, thử sửa và ghi chú lại",
+            "Bỏ cuộc",
+            "Xóa dự án",
+            "Không cần tìm nguyên nhân"
+          ],
+          "answer": 0
+        }
+      ],
+      "createdAt": "2026-06-20T12:23:56.351854Z",
+      "status": "submitted",
+      "answers": [
+        0,
+        0,
+        0
+      ],
+      "score": 100,
+      "inferredLevel": "advanced",
+      "submittedAt": "2026-06-20T12:24:08.679197Z"
+    },
+    {
+      "id": "quiz1781958359802",
+      "userId": "u003",
+      "topic": "web fullstack",
+      "quiz": [
+        {
+          "q": "Bạn học web fullstack để làm gì?",
+          "options": [
+            "Đi làm/làm dự án thực tế",
+            "Chỉ xem qua",
+            "Không có mục tiêu",
+            "Không chắc"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Cách học web fullstack hiệu quả nhất là gì?",
+          "options": [
+            "Học lý thuyết kết hợp thực hành",
+            "Chỉ đọc tiêu đề",
+            "Bỏ qua bài tập",
+            "Không cần ôn tập"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Khi gặp lỗi trong quá trình học, bạn nên làm gì?",
+          "options": [
+            "Đọc lỗi, hỏi AI, thử sửa và ghi chú lại",
+            "Bỏ cuộc",
+            "Xóa dự án",
+            "Không cần tìm nguyên nhân"
+          ],
+          "answer": 0
+        }
+      ],
+      "createdAt": "2026-06-20T12:25:59.802142Z",
+      "status": "created"
+    }
+  ],
+  "essayEvaluations": [],
+  "notifications": [
+    {
+      "id": "n001",
+      "userId": "u001",
+      "title": "Chào mừng bạn quay lại",
+      "message": "AI đã sẵn sàng tạo lộ trình học tập cá nhân cho bạn.",
+      "type": "ai",
+      "read": true,
+      "createdAt": "2026-06-01T08:00:00Z"
+    },
+    {
+      "id": "n002",
+      "userId": "u001",
+      "title": "Khóa học đang học",
+      "message": "Bạn đang đạt 70% tiến độ khóa HTML5 & CSS3 Foundation.",
+      "type": "learning",
+      "read": true,
+      "createdAt": "2026-06-01T09:00:00Z"
+    },
+    {
+      "id": "n003",
+      "userId": "u002",
+      "title": "Teacher Studio",
+      "message": "Bạn có thể thêm quiz và chương học mới cho khóa học của mình.",
+      "type": "teacher",
+      "read": false,
+      "createdAt": "2026-06-01T10:00:00Z"
+    },
+    {
+      "id": "n004",
+      "userId": "u003",
+      "title": "Admin Report",
+      "message": "AI đã phát hiện 1 lượt học có nguy cơ bỏ dở cần theo dõi.",
+      "type": "admin",
+      "read": false,
+      "createdAt": "2026-06-01T11:00:00Z"
+    }
+  ],
+  "learningNotes": [],
+  "reviews": [],
+  "auditLogs": [
+    {
+      "id": "a001",
+      "actorId": "u003",
+      "actorName": "Admin Demo",
+      "action": "login",
+      "target": "system",
+      "time": "2026-06-01T08:00:00Z"
+    },
+    {
+      "id": "a002",
+      "actorId": "u001",
+      "actorName": "Bùi Nhật Lâm",
+      "action": "lesson_completed",
+      "target": "HTML5 & CSS3 Foundation",
+      "time": "2026-06-01T08:15:00Z"
+    },
+    {
+      "id": "a003",
+      "actorId": "u002",
+      "actorName": "Giảng viên Demo",
+      "action": "course_updated",
+      "target": "JavaScript Modern Web",
+      "time": "2026-06-01T09:20:00Z"
+    },
+    {
+      "id": "audit1781576298575",
+      "actorId": "u001",
+      "actorName": "Bùi Nhật Lâm",
+      "action": "login",
+      "target": "system",
+      "time": "2026-06-16T02:18:18.575793Z"
+    },
+    {
+      "id": "audit1781579909615",
+      "actorId": "u001",
+      "actorName": "Bùi Nhật Lâm",
+      "action": "login",
+      "target": "system",
+      "time": "2026-06-16T03:18:29.615393Z"
+    },
+    {
+      "id": "audit1781958136553",
+      "actorId": "u001",
+      "actorName": "Bùi Nhật Lâm",
+      "action": "login",
+      "target": "system",
+      "time": "2026-06-20T12:22:16.553623Z"
+    },
+    {
+      "id": "audit1781958290980",
+      "actorId": "u002",
+      "actorName": "Giảng viên Demo",
+      "action": "login",
+      "target": "system",
+      "time": "2026-06-20T12:24:50.980725Z"
+    },
+    {
+      "id": "audit1781958330939",
+      "actorId": "u003",
+      "actorName": "Admin Demo",
+      "action": "login",
+      "target": "system",
+      "time": "2026-06-20T12:25:30.939688Z"
+    }
+  ],
+  "supportTickets": [],
+  "systemSettings": {
+    "platformName": "SkillPath AI Academy",
+    "semester": "2026",
+    "maintenanceMode": false,
+    "certificateIssuer": "SkillPath AI Academy",
+    "aiWeights": {
+      "semantic": 0.4,
+      "category": 0.18,
+      "level": 0.14,
+      "rating": 0.1,
+      "popularity": 0.08,
+      "skillMatch": 0.1
+    }
+  },
+  "recommendationHistory": [
+    {
+      "id": "rh1781576298597",
+      "userId": "u001",
+      "userName": "Bùi Nhật Lâm",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-16T02:18:18.597501Z",
+      "items": [
+        {
+          "courseId": "c002",
+          "courseTitle": "JavaScript Modern Web",
+          "score": 75,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, css",
+            "Bổ sung kỹ năng: es6, dom, async"
+          ]
+        },
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 66,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, ban",
+            "Bổ sung kỹ năng: mysql, sql, data modeling"
+          ]
+        },
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 65,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, css, dashboard",
+            "Bổ sung kỹ năng: reactjs, spa, hooks"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 63,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, database",
+            "Bổ sung kỹ năng: nodejs, express, authentication"
+          ]
+        },
+        {
+          "courseId": "c001",
+          "courseTitle": "HTML5 & CSS3 Foundation",
+          "score": 52,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Trùng kỹ năng: css, dung, frontend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rh1781580510727",
+      "userId": "u001",
+      "userName": "Bùi Nhật Lâm",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-16T03:28:30.727799Z",
+      "items": [
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 66,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, ban",
+            "Bổ sung kỹ năng: mysql, sql, data modeling"
+          ]
+        },
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 65,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, css, dashboard",
+            "Bổ sung kỹ năng: reactjs, spa, hooks"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 63,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, database",
+            "Bổ sung kỹ năng: nodejs, express, authentication"
+          ]
+        },
+        {
+          "courseId": "c002",
+          "courseTitle": "JavaScript Modern Web",
+          "score": 57,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, css",
+            "Bổ sung kỹ năng: es6, dom, async"
+          ]
+        },
+        {
+          "courseId": "c001",
+          "courseTitle": "HTML5 & CSS3 Foundation",
+          "score": 52,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Trùng kỹ năng: css, dung, frontend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rh1781580513719",
+      "userId": "u001",
+      "userName": "Bùi Nhật Lâm",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-16T03:28:33.719546Z",
+      "items": [
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 66,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, ban",
+            "Bổ sung kỹ năng: mysql, sql, data modeling"
+          ]
+        },
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 65,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, css, dashboard",
+            "Bổ sung kỹ năng: reactjs, spa, hooks"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 63,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, database",
+            "Bổ sung kỹ năng: nodejs, express, authentication"
+          ]
+        },
+        {
+          "courseId": "c002",
+          "courseTitle": "JavaScript Modern Web",
+          "score": 57,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, css",
+            "Bổ sung kỹ năng: es6, dom, async"
+          ]
+        },
+        {
+          "courseId": "c001",
+          "courseTitle": "HTML5 & CSS3 Foundation",
+          "score": 52,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Trùng kỹ năng: css, dung, frontend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rh1781580516462",
+      "userId": "u001",
+      "userName": "Bùi Nhật Lâm",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-16T03:28:36.462287Z",
+      "items": [
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 66,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, ban",
+            "Bổ sung kỹ năng: mysql, sql, data modeling"
+          ]
+        },
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 65,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, css, dashboard",
+            "Bổ sung kỹ năng: reactjs, spa, hooks"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 63,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, database",
+            "Bổ sung kỹ năng: nodejs, express, authentication"
+          ]
+        },
+        {
+          "courseId": "c002",
+          "courseTitle": "JavaScript Modern Web",
+          "score": 57,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, css",
+            "Bổ sung kỹ năng: es6, dom, async"
+          ]
+        },
+        {
+          "courseId": "c001",
+          "courseTitle": "HTML5 & CSS3 Foundation",
+          "score": 52,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Trùng kỹ năng: css, dung, frontend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rh1781580516608",
+      "userId": "u001",
+      "userName": "Bùi Nhật Lâm",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-16T03:28:36.608052Z",
+      "items": [
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 66,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, ban",
+            "Bổ sung kỹ năng: mysql, sql, data modeling"
+          ]
+        },
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 65,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, css, dashboard",
+            "Bổ sung kỹ năng: reactjs, spa, hooks"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 63,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, database",
+            "Bổ sung kỹ năng: nodejs, express, authentication"
+          ]
+        },
+        {
+          "courseId": "c002",
+          "courseTitle": "JavaScript Modern Web",
+          "score": 57,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, css",
+            "Bổ sung kỹ năng: es6, dom, async"
+          ]
+        },
+        {
+          "courseId": "c001",
+          "courseTitle": "HTML5 & CSS3 Foundation",
+          "score": 52,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Trùng kỹ năng: css, dung, frontend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rh1781580516760",
+      "userId": "u001",
+      "userName": "Bùi Nhật Lâm",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-16T03:28:36.760921Z",
+      "items": [
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 66,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, ban",
+            "Bổ sung kỹ năng: mysql, sql, data modeling"
+          ]
+        },
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 65,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, css, dashboard",
+            "Bổ sung kỹ năng: reactjs, spa, hooks"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 63,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, database",
+            "Bổ sung kỹ năng: nodejs, express, authentication"
+          ]
+        },
+        {
+          "courseId": "c002",
+          "courseTitle": "JavaScript Modern Web",
+          "score": 57,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, css",
+            "Bổ sung kỹ năng: es6, dom, async"
+          ]
+        },
+        {
+          "courseId": "c001",
+          "courseTitle": "HTML5 & CSS3 Foundation",
+          "score": 52,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Trùng kỹ năng: css, dung, frontend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rh1781580516892",
+      "userId": "u001",
+      "userName": "Bùi Nhật Lâm",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-16T03:28:36.892884Z",
+      "items": [
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 66,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, ban",
+            "Bổ sung kỹ năng: mysql, sql, data modeling"
+          ]
+        },
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 65,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, css, dashboard",
+            "Bổ sung kỹ năng: reactjs, spa, hooks"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 63,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, database",
+            "Bổ sung kỹ năng: nodejs, express, authentication"
+          ]
+        },
+        {
+          "courseId": "c002",
+          "courseTitle": "JavaScript Modern Web",
+          "score": 57,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Trùng kỹ năng: api, backend, css",
+            "Bổ sung kỹ năng: es6, dom, async"
+          ]
+        },
+        {
+          "courseId": "c001",
+          "courseTitle": "HTML5 & CSS3 Foundation",
+          "score": 52,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Trùng kỹ năng: css, dung, frontend"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rh1781958221484",
+      "userId": "u001",
+      "userName": "Bùi Nhật Lâm",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-20T12:23:41.484820Z",
+      "items": [
+        {
+          "courseId": "c007",
+          "courseTitle": "Machine Learning Practical",
+          "score": 71,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: machine learning, ai, python"
+          ]
+        },
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 41,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: mysql, sql, database"
+          ]
+        },
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 38,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: react, reactjs, javascript",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 35,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Bổ sung kỹ năng: nodejs, express, backend",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c006",
+          "courseTitle": "Python Data Analysis",
+          "score": 27,
+          "reasons": [
+            "Bổ sung kỹ năng: python, data, pandas",
+            "Đánh giá cao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rh1781958223739",
+      "userId": "u001",
+      "userName": "Bùi Nhật Lâm",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-20T12:23:43.739968Z",
+      "items": [
+        {
+          "courseId": "c007",
+          "courseTitle": "Machine Learning Practical",
+          "score": 71,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: machine learning, ai, python"
+          ]
+        },
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 41,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: mysql, sql, database"
+          ]
+        },
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 38,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: react, reactjs, javascript",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 35,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Bổ sung kỹ năng: nodejs, express, backend",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c006",
+          "courseTitle": "Python Data Analysis",
+          "score": 27,
+          "reasons": [
+            "Bổ sung kỹ năng: python, data, pandas",
+            "Đánh giá cao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rh1781958225539",
+      "userId": "u001",
+      "userName": "Bùi Nhật Lâm",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-20T12:23:45.539746Z",
+      "items": [
+        {
+          "courseId": "c007",
+          "courseTitle": "Machine Learning Practical",
+          "score": 71,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: machine learning, ai, python"
+          ]
+        },
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 41,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: mysql, sql, database"
+          ]
+        },
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 38,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: react, reactjs, javascript",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 35,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Bổ sung kỹ năng: nodejs, express, backend",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c006",
+          "courseTitle": "Python Data Analysis",
+          "score": 27,
+          "reasons": [
+            "Bổ sung kỹ năng: python, data, pandas",
+            "Đánh giá cao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rh1781958225971",
+      "userId": "u001",
+      "userName": "Bùi Nhật Lâm",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-20T12:23:45.971690Z",
+      "items": [
+        {
+          "courseId": "c007",
+          "courseTitle": "Machine Learning Practical",
+          "score": 71,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: machine learning, ai, python"
+          ]
+        },
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 41,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: mysql, sql, database"
+          ]
+        },
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 38,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: react, reactjs, javascript",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 35,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Bổ sung kỹ năng: nodejs, express, backend",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c006",
+          "courseTitle": "Python Data Analysis",
+          "score": 27,
+          "reasons": [
+            "Bổ sung kỹ năng: python, data, pandas",
+            "Đánh giá cao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rh1781958226091",
+      "userId": "u001",
+      "userName": "Bùi Nhật Lâm",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-20T12:23:46.091501Z",
+      "items": [
+        {
+          "courseId": "c007",
+          "courseTitle": "Machine Learning Practical",
+          "score": 71,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: machine learning, ai, python"
+          ]
+        },
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 41,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: mysql, sql, database"
+          ]
+        },
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 38,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: react, reactjs, javascript",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 35,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Bổ sung kỹ năng: nodejs, express, backend",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c006",
+          "courseTitle": "Python Data Analysis",
+          "score": 27,
+          "reasons": [
+            "Bổ sung kỹ năng: python, data, pandas",
+            "Đánh giá cao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rh1781958226256",
+      "userId": "u001",
+      "userName": "Bùi Nhật Lâm",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-20T12:23:46.256733Z",
+      "items": [
+        {
+          "courseId": "c007",
+          "courseTitle": "Machine Learning Practical",
+          "score": 71,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: machine learning, ai, python"
+          ]
+        },
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 41,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: mysql, sql, database"
+          ]
+        },
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 38,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: react, reactjs, javascript",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 35,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Bổ sung kỹ năng: nodejs, express, backend",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c006",
+          "courseTitle": "Python Data Analysis",
+          "score": 27,
+          "reasons": [
+            "Bổ sung kỹ năng: python, data, pandas",
+            "Đánh giá cao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rh1781958226384",
+      "userId": "u001",
+      "userName": "Bùi Nhật Lâm",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-20T12:23:46.384993Z",
+      "items": [
+        {
+          "courseId": "c007",
+          "courseTitle": "Machine Learning Practical",
+          "score": 71,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: machine learning, ai, python"
+          ]
+        },
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 41,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: mysql, sql, database"
+          ]
+        },
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 38,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: react, reactjs, javascript",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 35,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Bổ sung kỹ năng: nodejs, express, backend",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c006",
+          "courseTitle": "Python Data Analysis",
+          "score": 27,
+          "reasons": [
+            "Bổ sung kỹ năng: python, data, pandas",
+            "Đánh giá cao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rh1781958226556",
+      "userId": "u001",
+      "userName": "Bùi Nhật Lâm",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-20T12:23:46.556172Z",
+      "items": [
+        {
+          "courseId": "c007",
+          "courseTitle": "Machine Learning Practical",
+          "score": 71,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: machine learning, ai, python"
+          ]
+        },
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 41,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: mysql, sql, database"
+          ]
+        },
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 38,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: react, reactjs, javascript",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 35,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Bổ sung kỹ năng: nodejs, express, backend",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c006",
+          "courseTitle": "Python Data Analysis",
+          "score": 27,
+          "reasons": [
+            "Bổ sung kỹ năng: python, data, pandas",
+            "Đánh giá cao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rh1781958228769",
+      "userId": "u001",
+      "userName": "Bùi Nhật Lâm",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-20T12:23:48.769770Z",
+      "items": [
+        {
+          "courseId": "c007",
+          "courseTitle": "Machine Learning Practical",
+          "score": 71,
+          "reasons": [
+            "Cùng lĩnh vực",
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: machine learning, ai, python"
+          ]
+        },
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 41,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: mysql, sql, database"
+          ]
+        },
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 38,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: react, reactjs, javascript",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 35,
+          "reasons": [
+            "Nội dung giống hồ sơ",
+            "Bổ sung kỹ năng: nodejs, express, backend",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c006",
+          "courseTitle": "Python Data Analysis",
+          "score": 27,
+          "reasons": [
+            "Bổ sung kỹ năng: python, data, pandas",
+            "Đánh giá cao"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rh1781958355986",
+      "userId": "u003",
+      "userName": "Admin Demo",
+      "source": "learning_analysis",
+      "createdAt": "2026-06-20T12:25:55.986247Z",
+      "items": [
+        {
+          "courseId": "c003",
+          "courseTitle": "ReactJS Project Masterclass",
+          "score": 32,
+          "reasons": [
+            "Trùng kỹ năng: dashboard, quan",
+            "Bổ sung kỹ năng: react, reactjs, javascript",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c004",
+          "courseTitle": "NodeJS Express REST API",
+          "score": 32,
+          "reasons": [
+            "Phù hợp trình độ",
+            "Bổ sung kỹ năng: nodejs, express, backend",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c005",
+          "courseTitle": "MySQL Database for Developers",
+          "score": 27,
+          "reasons": [
+            "Trùng kỹ năng: quan",
+            "Bổ sung kỹ năng: mysql, sql, database"
+          ]
+        },
+        {
+          "courseId": "c002",
+          "courseTitle": "JavaScript Modern Web",
+          "score": 25,
+          "reasons": [
+            "Bổ sung kỹ năng: javascript, es6, frontend",
+            "Đánh giá cao"
+          ]
+        },
+        {
+          "courseId": "c007",
+          "courseTitle": "Machine Learning Practical",
+          "score": 24,
+          "reasons": [
+            "Bổ sung kỹ năng: machine learning, ai, python",
+            "Đánh giá cao"
+          ]
+        }
+      ]
+    }
+  ]
+}

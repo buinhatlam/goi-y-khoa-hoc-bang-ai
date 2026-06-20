@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillPath AI Python Flask</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div id="toast" class="toast hidden"></div>
+
+  <section id="authScreen" class="auth-screen">
+    <div class="auth-visual">
+      <div class="auth-orb"></div>
+      <span class="pill">Python Flask + AI Assistant</span>
+      <h1>SkillPath AI</h1>
+      <p>
+        Phiên bản Python Flask của hệ thống gợi ý khóa học bằng AI.
+        Có đăng nhập, đăng ký, phân quyền, AI Assistant, My AI Plan, Teacher Studio và Admin Control Center.
+      </p>
+      <div class="auth-features">
+        <span>Flask Backend</span>
+        <span>AI Assistant</span>
+        <span>Skill Gap</span>
+        <span>Roadmap</span>
+        <span>Teacher Studio</span>
+        <span>Admin Control</span>
+      </div>
+    </div>
+
+    <div class="auth-card-main">
+      <div class="auth-tabs">
+        <button id="showLogin" class="auth-tab active">Đăng nhập</button>
+        <button id="showRegister" class="auth-tab">Đăng ký</button>
+      </div>
+
+      <div id="loginPanel" class="auth-panel active">
+        <h2>Đăng nhập</h2>
+        <p>Sử dụng tài khoản demo hoặc tài khoản đã đăng ký.</p>
+        <label>Email<input id="loginEmailInput" value="student@demo.com"></label>
+        <label>Mật khẩu<input id="loginPasswordInput" type="password" value="123456"></label>
+        <button id="loginSubmit" class="btn primary auth-submit">Đăng nhập</button>
+
+        <div class="demo-box">
+          <strong>Tài khoản demo</strong>
+          <button class="demo-account" data-email="student@demo.com">Người học</button>
+          <button class="demo-account" data-email="teacher@demo.com">Giảng viên</button>
+          <button class="demo-account" data-email="admin@demo.com">Admin</button>
+          <small>Mật khẩu demo: 123456</small>
+        </div>
+      </div>
+
+      <div id="registerPanel" class="auth-panel">
+        <h2>Đăng ký</h2>
+        <p>Tạo tài khoản mới để AI cá nhân hóa quá trình học.</p>
+        <div class="form-grid">
+          <label>Họ tên<input id="regName"></label>
+          <label>Email<input id="regEmail"></label>
+          <label>Mật khẩu<input id="regPassword" type="password"></label>
+          <label>Vai trò
+            <select id="regRole"><option value="student">Người học</option><option value="teacher">Giảng viên</option></select>
+          </label>
+          <label>Mục tiêu nghề nghiệp
+            <select id="regCareer">
+              <option>Web Fullstack Developer</option>
+              <option>AI Engineer</option>
+              <option>Data Analyst</option>
+              <option>Mobile Developer</option>
+              <option>UI/UX Designer</option>
+              <option>Web Security Specialist</option>
+            </select>
+          </label>
+          <label>Trình độ
+            <select id="regLevel"><option value="beginner">Cơ bản</option><option value="intermediate">Trung bình</option><option value="advanced">Nâng cao</option></select>
+          </label>
+          <label class="span-2">Kỹ năng đã có<input id="regSkills" placeholder="html, css, python..."></label>
+          <label class="span-2">Mục tiêu học tập<textarea id="regGoal" rows="3"></textarea></label>
+        </div>
+        <button id="registerSubmit" class="btn primary auth-submit">Tạo tài khoản</button>
+      </div>
+    </div>
+  </section>
+
+  <div id="appShell" class="app-shell hidden">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">PY</div>
+        <div>
+          <h1>SkillPath AI</h1>
+          <p>Python Flask Version</p>
+        </div>
+      </div>
+      <nav>
+        <button class="nav active" data-page="dashboard">Dashboard</button>
+        <button class="nav" data-page="assistant">AI Assistant</button>
+        <button class="nav" data-page="onboarding" data-role-allow="student,admin">AI Onboarding</button>
+        <button class="nav" data-page="analysis" data-role-allow="student,admin">AI Analysis</button>
+        <button class="nav" data-page="entryQuiz" data-role-allow="student,admin">Quiz đầu vào</button>
+        <button class="nav" data-page="hub">AI Support Hub</button>
+        <button class="nav" data-page="courses">Khóa học</button>
+        <button class="nav" data-page="profile" data-role-allow="student,admin">Hồ sơ AI</button>
+        <button class="nav" data-page="myplan" data-role-allow="student,admin">My AI Plan</button>
+        <button class="nav" data-page="learning" data-role-allow="student,admin">Đang học</button>
+        <button class="nav" data-page="teacherStudio" data-role-allow="teacher,admin">Teacher Studio</button>
+        <button class="nav" data-page="adminCenter" data-role-allow="admin">Admin Control</button>
+      </nav>
+      <div class="mini-user">
+        <div id="avatar" class="avatar">?</div>
+        <div>
+          <strong id="miniName">Chưa đăng nhập</strong>
+          <span id="miniRole">Chọn tài khoản demo</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <span class="eyebrow">Python Flask Graduation Project</span>
+          <h2 id="pageTitle">AI Assistant giải quyết yêu cầu người dùng</h2>
+        </div>
+        <div class="auth">
+          <button id="notificationBtn" class="btn soft">Thông báo <span id="notifyCount" class="badge">0</span></button>
+          <button id="backToAuth" class="btn soft">Tài khoản</button>
+          <button id="logoutBtn" class="btn ghost">Đăng xuất</button>
+        </div>
+      </header>
+
+
+      <section id="dashboard" class="page active">
+        <div class="panel dashboard-hero">
+          <div>
+            <span class="pill">Real Platform Dashboard</span>
+            <h1 id="dashboardGreeting">Xin chào</h1>
+            <p id="dashboardSubtitle">Theo dõi học tập, quản lý hệ thống và nhận cảnh báo AI theo từng vai trò.</p>
+          </div>
+          <div class="status-card">
+            <strong>Trạng thái hệ thống</strong>
+            <span class="tag green">Online</span>
+            <span class="tag">Python Flask</span>
+          </div>
+        </div>
+
+        <div id="dashboardKpis" class="kpi-grid"></div>
+
+        <div class="grid-2">
+          <div class="panel">
+            <h3 id="dashboardMainTitle">Hoạt động chính</h3>
+            <div id="dashboardMain" class="structured"></div>
+          </div>
+          <div class="panel">
+            <h3>Thông báo & việc cần làm</h3>
+            <div id="dashboardSide" class="structured"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="assistant" class="page">
+        <div class="hero">
+          <div>
+            <span class="pill">AI Assistant là trung tâm hệ thống</span>
+            <h1>Python Flask backend cho hệ thống gợi ý khóa học bằng AI.</h1>
+            <p>
+              AI phân tích hồ sơ, gợi ý khóa học, tạo roadmap, phát hiện skill gap,
+              chấm tự luận, hỗ trợ giảng viên và admin.
+            </p>
+            <div class="prompt-row">
+              <button class="prompt">Tôi nên học gì?</button>
+              <button class="prompt">Phân tích kỹ năng còn thiếu</button>
+              <button class="prompt">Tạo lộ trình fullstack 8 tuần</button>
+              <button class="prompt">Giải thích React là gì</button>
+              <button class="prompt">Tạo quiz về JavaScript</button>
+              <button class="prompt">Tạo báo cáo hệ thống</button>
+            </div>
+          </div>
+          <div class="ai-panel">
+            <div class="orb"></div>
+            <h3>Flask AI Engine</h3>
+            <p id="intentPreview">Sẵn sàng phân tích yêu cầu.</p>
+          </div>
+        </div>
+
+        <div class="assistant-layout">
+          <div class="panel chat-panel">
+            <div class="chat-head">
+              <div>
+                <h3>AI Assistant</h3>
+                <p>Nhập yêu cầu tự nhiên. Backend Python sẽ xử lý intent và trả kết quả.</p>
+              </div>
+              <button id="clearChat" class="btn soft">Xóa chat</button>
+            </div>
+            <div id="chatBox" class="chatbox">
+              <div class="msg bot">Xin chào! Tôi là AI Assistant của SkillPath AI Python Flask.</div>
+            </div>
+            <div class="chat-input">
+              <input id="chatInput" placeholder="Ví dụ: Tôi muốn học web fullstack..." />
+              <button id="sendBtn" class="btn primary">Gửi</button>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Kết quả AI có cấu trúc</h3>
+            <p>AI trả về intent, topic, card, action button.</p>
+            <div id="roleNotice" class="role-notice"></div>
+            <div id="aiStructured" class="structured empty">Chưa có yêu cầu nào.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="onboarding" class="page">
+        <div class="grid-2">
+          <div class="panel">
+            <h3>AI Onboarding</h3>
+            <p>AI hỏi thông tin ban đầu và tạo My AI Plan.</p>
+            <div class="form-grid">
+              <label>Mục tiêu nghề nghiệp
+                <select id="onCareer">
+                  <option>Web Fullstack Developer</option><option>AI Engineer</option><option>Data Analyst</option><option>Mobile Developer</option><option>UI/UX Designer</option><option>Web Security Specialist</option>
+                </select>
+              </label>
+              <label>Lĩnh vực
+                <select id="onMajor"><option value="web">Web</option><option value="ai">AI</option><option value="data">Data</option><option value="design">UI/UX</option><option value="security">Security</option></select>
+              </label>
+              <label>Trình độ<select id="onLevel"><option value="beginner">Cơ bản</option><option value="intermediate">Trung bình</option><option value="advanced">Nâng cao</option></select></label>
+              <label>Số giờ học/tuần<input id="onHours" type="number" value="8"></label>
+              <label class="span-2">Kỹ năng đã có<input id="onSkills" placeholder="html, css, python..."></label>
+              <label class="span-2">Sở thích<input id="onInterests" placeholder="frontend, project, ai..."></label>
+              <label class="span-2">Mục tiêu chi tiết<textarea id="onGoal" rows="4"></textarea></label>
+            </div>
+            <button id="finishOnboarding" class="btn primary">Hoàn tất AI Onboarding</button>
+          </div>
+          <div class="panel">
+            <h3>Kết quả</h3>
+            <div id="onboardingResult" class="structured empty">Chưa có dữ liệu.</div>
+          </div>
+        </div>
+      </section>
+
+
+      <section id="analysis" class="page">
+        <div class="panel">
+          <div class="section-head">
+            <div><h3>AI Learning Analysis</h3><p>Trang phân tích năng lực, lý do gợi ý, lộ trình học và AI Mentor.</p></div>
+            <div class="button-row"><button id="loadAnalysis" class="btn primary">Phân tích bằng AI</button><button id="loadRecommendationHistory" class="btn soft">Lịch sử gợi ý</button></div>
+          </div>
+          <div id="analysisContent" class="structured empty">Bấm “Phân tích bằng AI” để xem kết quả.</div>
+        </div>
+      </section>
+
+      <section id="entryQuiz" class="page">
+        <div class="grid-2">
+          <div class="panel">
+            <h3>AI Entry Quiz</h3>
+            <p>AI tạo bài kiểm tra đầu vào, chấm điểm và tự cập nhật trình độ người học.</p>
+            <label>Chủ đề kiểm tra<input id="entryQuizTopic" value="web fullstack"></label>
+            <div class="button-row"><button id="createEntryQuiz" class="btn primary">Tạo quiz đầu vào</button><button id="submitEntryQuiz" class="btn soft">Nộp quiz</button></div>
+            <div id="entryQuizBox" class="structured empty">Chưa tạo quiz.</div>
+          </div>
+          <div class="panel"><h3>Kết quả chấm điểm</h3><div id="entryQuizResult" class="structured empty">Chưa có kết quả.</div></div>
+        </div>
+      </section>
+
+      <section id="hub" class="page">
+        <div class="panel">
+          <h3>AI Support Hub</h3>
+          <p>Các năng lực chính của AI trong hệ thống.</p>
+          <div class="cap-grid">
+            <div class="cap"><strong>AI Tư vấn học tập</strong><span>Hỏi mục tiêu, gợi ý học gì trước.</span></div>
+            <div class="cap"><strong>AI Skill Gap</strong><span>So sánh kỹ năng hiện tại với mục tiêu.</span></div>
+            <div class="cap"><strong>AI Roadmap</strong><span>Tạo lộ trình học theo tuần.</span></div>
+            <div class="cap"><strong>AI Action</strong><span>Lưu plan, đăng ký khóa, tạo quiz.</span></div>
+            <div class="cap"><strong>AI Tutor</strong><span>Giải thích bài học và chấm tự luận.</span></div>
+            <div class="cap"><strong>Teacher Copilot</strong><span>Tạo syllabus, quiz, chương học.</span></div>
+            <div class="cap"><strong>Admin Copilot</strong><span>Báo cáo, thống kê, cảnh báo rủi ro.</span></div>
+            <div class="cap"><strong>Python Flask</strong><span>Backend rõ ràng, hợp đề tài AI.</span></div>
+            <div class="cap"><strong>Bảo mật mật khẩu</strong><span>Mã hóa password bằng werkzeug.security.</span></div>
+            <div class="cap"><strong>Learning Room</strong><span>Hoàn thành bài học, làm quiz và cấp chứng chỉ.</span></div>
+            <div class="cap"><strong>Export Report</strong><span>Admin xuất báo cáo CSV người dùng và khóa học.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="courses" class="page">
+        <div class="panel">
+          <div class="section-head"><div><h3>Khóa học</h3><p>Tìm kiếm và đăng ký khóa học.</p></div></div>
+          <div class="filters">
+            <input id="courseSearch" placeholder="Tìm react, ai, data..." />
+            <select id="courseCategory"><option value="all">Tất cả</option><option value="web">Web</option><option value="data">Data</option><option value="ai">AI</option><option value="design">UI/UX</option></select>
+            <select id="courseLevel"><option value="all">Tất cả cấp độ</option><option value="beginner">Cơ bản</option><option value="intermediate">Trung bình</option><option value="advanced">Nâng cao</option></select>
+            <button id="loadCourses" class="btn soft">Lọc</button>
+          </div>
+          <div id="courseList" class="course-grid"></div>
+        </div>
+      </section>
+
+      <section id="profile" class="page">
+        <div class="grid-2">
+          <div class="panel">
+            <h3>Hồ sơ AI</h3>
+            <div class="form-grid">
+              <label>Họ tên<input id="profileName"></label>
+              <label>Mục tiêu nghề nghiệp
+                <select id="careerTarget"><option>Web Fullstack Developer</option><option>AI Engineer</option><option>Data Analyst</option><option>Mobile Developer</option><option>UI/UX Designer</option><option>Web Security Specialist</option></select>
+              </label>
+              <label>Lĩnh vực<select id="profileMajor"><option value="web">Web</option><option value="data">Data</option><option value="ai">AI</option><option value="design">UI/UX</option><option value="security">Security</option></select></label>
+              <label>Trình độ<select id="profileLevel"><option value="beginner">Cơ bản</option><option value="intermediate">Trung bình</option><option value="advanced">Nâng cao</option></select></label>
+              <label>Số giờ/tuần<input id="hoursPerWeek" type="number"></label>
+              <label>Phong cách học<select id="learningStyle"><option value="project">Theo dự án</option><option value="video">Video</option><option value="reading">Bài đọc</option><option value="quiz">Quiz</option></select></label>
+              <label class="span-2">Kỹ năng đã có<input id="skills"></label>
+              <label class="span-2">Sở thích<input id="interests"></label>
+              <label class="span-2">Mục tiêu chi tiết<textarea id="goal" rows="5"></textarea></label>
+            </div>
+            <button id="saveProfile" class="btn primary">Lưu hồ sơ AI</button>
+          </div>
+          <div class="panel"><h3>AI Assessment</h3><div id="assessmentBox" class="structured empty">Chưa phân tích.</div></div>
+        </div>
+      </section>
+
+      <section id="myplan" class="page">
+        <div class="panel">
+          <div class="section-head">
+            <div><h3>My AI Plan</h3><p>Kế hoạch học tập cá nhân được AI lưu lại.</p></div>
+            <div class="button-row"><button id="saveAIPlan" class="btn primary">Tạo/Lưu kế hoạch AI</button><button id="saveRealAIPlan" class="btn accent">Tạo lộ trình bằng AI thật</button><button id="loadAIPlan" class="btn soft">Tải kế hoạch</button></div>
+          </div>
+          <div id="myPlanContent" class="myplan-content empty">Chưa có kế hoạch.</div>
+        </div>
+      </section>
+
+      <section id="learning" class="page">
+        <div class="panel">
+          <h3>Đang học</h3>
+          <button id="loadLearning" class="btn primary">Tải khóa đang học</button>
+          <div class="essay-box">
+            <h3>AI chấm câu trả lời tự luận</h3>
+            <div class="form-grid">
+              <label class="span-2">Câu hỏi<input id="essayQuestion" value="React component là gì?"></label>
+              <label class="span-2">Câu trả lời<textarea id="essayAnswer" rows="4"></textarea></label>
+            </div>
+            <button id="evaluateEssay" class="btn primary">AI chấm bài</button>
+            <div id="essayResult" class="structured"></div>
+          </div>
+          <div id="learningList" class="learning-list"></div>
+        </div>
+      </section>
+
+      <section id="teacherStudio" class="page">
+        <div class="panel">
+          <div class="section-head">
+            <div><h3>Teacher Studio</h3><p>Quản lý khóa học, chương, quiz và học viên.</p></div>
+            <button id="loadTeacherStudio" class="btn primary">Tải khóa học của tôi</button>
+          </div>
+          <div id="teacherStudioContent" class="teacher-studio"></div>
+        </div>
+      </section>
+
+      <section id="adminCenter" class="page">
+        <div class="panel">
+          <div class="section-head">
+            <div><h3>Admin Control Center</h3><p>Quản lý người dùng, khóa học và AI Smart Report.</p></div>
+            <div class="button-row">
+              <button id="loadAdminCenterUsers" class="btn soft">Người dùng</button>
+              <button id="loadAdminCenterCourses" class="btn soft">Khóa học</button>
+              <button id="loadSmartReport" class="btn primary">AI Smart Report</button>
+              <button id="loadAuditLogs" class="btn soft">Nhật ký hệ thống</button>
+              <button id="loadSettings" class="btn soft">Cài đặt hệ thống</button>
+              <button id="loadAnalytics" class="btn soft">Biểu đồ</button>
+              <button id="loadAIWeights" class="btn soft">Trọng số AI</button>
+              <button id="loadRecHistoryAdmin" class="btn soft">Lịch sử AI</button>
+              <button id="exportUsers" class="btn soft">Xuất Users CSV</button>
+              <button id="exportCourses" class="btn soft">Xuất Courses CSV</button>
+            </div>
+          </div>
+          <div id="adminCenterContent"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="modal" class="modal hidden"><div class="modal-content"><button id="closeModal" class="modal-close">×</button><div id="modalBody"></div></div></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

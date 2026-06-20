@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: skillpath-ai-python-flask
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    plan: free
+    envVars:
+      - key: FLASK_DEBUG
+        value: "0"
